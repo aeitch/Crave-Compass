@@ -1,15 +1,16 @@
 import React from 'react';
 import { Compass, Facebook, Twitter, Instagram } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 const Footer = () => {
     return (
-        <footer className="bg-brand-card border-t border-gray-200 pt-12 pb-8">
+        <footer id="contact" className="bg-brand-card border-t border-gray-200 pt-12 pb-8 dark:bg-gray-900 dark:border-gray-800 transition-colors">
             <div className="container mx-auto px-4">
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
                     <div className="col-span-1 md:col-span-1">
-                        <div className="flex items-center gap-2 text-brand-accent mb-4">
-                            <Compass size={24} />
-                            <h3 className="text-xl font-bold text-gray-900">CraveCompass</h3>
+                        <div className="flex items-center gap-2 mb-4">
+                            <img src={logo} alt="CraveCompass Logo" className="h-8 w-auto object-contain" />
+                            <h3 className="text-xl font-bold text-gray-900 dark:text-white">CraveCompass</h3>
                         </div>
                         <p className="text-gray-600 mb-4">
                             Discover the best food in your area based on your unique taste profile.

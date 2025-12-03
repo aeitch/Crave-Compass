@@ -1,9 +1,12 @@
 import React from 'react';
 import Dashboard from './components/Dashboard';
+import { UserProvider } from './context/UserContext';
 
 function App() {
     return (
-        <Dashboard />
+        <UserProvider>
+            <Dashboard />
+        </UserProvider>
     );
 }
 
